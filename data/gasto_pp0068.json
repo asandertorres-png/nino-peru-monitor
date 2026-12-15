@@ -5,7 +5,7 @@
  "fuente": "MEF, Portal de Datos Abiertos: Presupuesto y Ejecucion de Gasto (SIAF), archivo diario del anio",
  "url": "https://fs.datosabiertos.mef.gob.pe/datastorefiles/2026-Gasto-Diario.csv",
  "recurso": null,
- "descargado": "2026-12-11T23:37-05:00",
+ "descargado": "2026-12-15T04:04-05:00",
  "columnas_usadas": {
   "programa": "PROGRAMA_PPTO",
   "programa_nombre": "PROGRAMA_PPTO_NOMBRE",
@@ -23,26 +23,26 @@
  },
  "mes_corte": 12,
  "meses_en_archivo": {
-  "09": 18958,
+  "09": 18959,
   "08": 17687,
   "07": 18339,
   "06": 16438,
   "05": 17537,
   "04": 16890,
   "03": 17175,
-  "02": 14109,
-  "12": 11196,
-  "11": 20959,
-  "10": 18227,
+  "02": 14111,
+  "12": 13123,
+  "11": 20971,
+  "10": 18228,
   "01": 8058,
-  "00": 61348
+  "00": 64975
  },
  "anios_en_archivo": {
-  "2026": 256921
+  "2026": 262491
  },
  "por_mes": {
   "00": {
-   "pim": 5158847095.0,
+   "pim": 5184505137.0,
    "devengado": 0.0
   },
   "01": {
@@ -91,48 +91,48 @@
   },
   "12": {
    "pim": 0.0,
-   "devengado": 125103502.81
+   "devengado": 182406281.46
   }
  },
  "controles": [],
- "filas_leidas": 10828875,
- "filas_pp0068": 256921,
+ "filas_leidas": 10973623,
+ "filas_pp0068": 262491,
  "poblacion_fuente": "INEI, Censos Nacionales 2017 (poblacion censada por departamento)",
  "unidad": "soles corrientes",
  "total": {
   "pia": 2187279465.0,
-  "pim": 5158847095.0,
-  "certificado": 4664356166.44,
-  "comprometido": 3562720491.84,
-  "devengado": 2904475975.86,
-  "girado": 2820849870.5,
-  "avance_pct": 56.3,
-  "devengado_per_capita": 98.85
+  "pim": 5184505137.0,
+  "certificado": 4687955365.94,
+  "comprometido": 3628735608.25,
+  "devengado": 2961778754.51,
+  "girado": 2853072815.93,
+  "avance_pct": 57.1,
+  "devengado_per_capita": 100.8
  },
  "por_nivel_gobierno": {
   "GOBIERNOS REGIONALES": {
    "pia": 407813538.0,
-   "pim": 950325331.0,
-   "certificado": 871388415.92,
-   "comprometido": 779687566.39,
-   "devengado": 692848480.71,
-   "girado": 684045837.29
+   "pim": 965497666.0,
+   "certificado": 881670240.47,
+   "comprometido": 782359160.65,
+   "devengado": 697033550.39,
+   "girado": 686449823.69
   },
   "GOBIERNOS LOCALES": {
    "pia": 261771941.0,
-   "pim": 1435289758.0,
-   "certificado": 1298295117.21,
-   "comprometido": 977714702.53,
-   "devengado": 822833091.32,
-   "girado": 792038590.58
+   "pim": 1444767464.0,
+   "certificado": 1310345797.12,
+   "comprometido": 989454912.52,
+   "devengado": 830674070.5,
+   "girado": 799166910.83
   },
   "GOBIERNO NACIONAL": {
    "pia": 1517693986.0,
-   "pim": 2773232006.0,
-   "certificado": 2494672633.31,
-   "comprometido": 1805318222.92,
-   "devengado": 1388794403.83,
-   "girado": 1344765442.63
+   "pim": 2774240007.0,
+   "certificado": 2495939328.35,
+   "comprometido": 1856921535.08,
+   "devengado": 1434071133.62,
+   "girado": 1367456081.41
   }
  },
  "otros": {
@@ -149,12 +149,12 @@
  "departamentos": {
   "Amazonas": {
    "pia": 10038335.0,
-   "pim": 27151661.0,
-   "certificado": 25409005.02,
-   "comprometido": 21771095.92,
-   "devengado": 20753088.12,
-   "girado": 20510263.84,
-   "filas": 5310,
+   "pim": 27113829.0,
+   "certificado": 25507419.78,
+   "comprometido": 22148297.54,
+   "devengado": 21375159.07,
+   "girado": 21225126.75,
+   "filas": 5387,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 148785.77,
@@ -168,20 +168,20 @@
     "09": 1474754.89,
     "10": 1418598.58,
     "11": 1448982.1,
-    "12": 1174739.23
+    "12": 1796810.18
    },
-   "avance_pct": 76.4,
-   "pim_per_capita": 71.57,
-   "devengado_per_capita": 54.7
+   "avance_pct": 78.8,
+   "pim_per_capita": 71.47,
+   "devengado_per_capita": 56.34
   },
   "Ancash": {
    "pia": 38995073.0,
-   "pim": 313031746.0,
-   "certificado": 294787947.48,
-   "comprometido": 167125696.39,
-   "devengado": 133112135.35,
-   "girado": 125180440.33,
-   "filas": 16721,
+   "pim": 316021824.0,
+   "certificado": 296851897.63,
+   "comprometido": 169704037.5,
+   "devengado": 133818420.86,
+   "girado": 128222688.21,
+   "filas": 16905,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 1417636.12,
@@ -195,20 +195,20 @@
     "09": 15384957.73,
     "10": 20240518.32,
     "11": 21788979.2,
-    "12": 8146342.48
+    "12": 8852627.99
    },
-   "avance_pct": 42.5,
-   "pim_per_capita": 288.9,
-   "devengado_per_capita": 122.85
+   "avance_pct": 42.3,
+   "pim_per_capita": 291.66,
+   "devengado_per_capita": 123.5
   },
   "Apurimac": {
    "pia": 23867347.0,
-   "pim": 74035979.0,
-   "certificado": 53312026.71,
-   "comprometido": 43384421.42,
-   "devengado": 37337015.84,
-   "girado": 36690387.69,
-   "filas": 8920,
+   "pim": 74198417.0,
+   "certificado": 54406093.81,
+   "comprometido": 44332330.13,
+   "devengado": 38107031.0,
+   "girado": 37163258.52,
+   "filas": 9335,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 212325.97,
@@ -222,20 +222,20 @@
     "09": 7020464.81,
     "10": 4245030.31,
     "11": 6135408.84,
-    "12": 1394406.74
+    "12": 2164421.9
    },
-   "avance_pct": 50.4,
-   "pim_per_capita": 182.46,
-   "devengado_per_capita": 92.02
+   "avance_pct": 51.4,
+   "pim_per_capita": 182.86,
+   "devengado_per_capita": 93.92
   },
   "Arequipa": {
    "pia": 42885762.0,
-   "pim": 303811646.0,
-   "certificado": 261282008.47,
-   "comprometido": 198722337.38,
-   "devengado": 180089602.5,
-   "girado": 171119496.18,
-   "filas": 15396,
+   "pim": 303880954.0,
+   "certificado": 262189985.94,
+   "comprometido": 200879937.57,
+   "devengado": 182438160.47,
+   "girado": 172015386.94,
+   "filas": 15764,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 9122490.8,
@@ -249,20 +249,20 @@
     "09": 13810924.86,
     "10": 16029546.4,
     "11": 48054974.08,
-    "12": 7953808.0
+    "12": 10302365.97
    },
-   "avance_pct": 59.3,
-   "pim_per_capita": 219.72,
-   "devengado_per_capita": 130.24
+   "avance_pct": 60.0,
+   "pim_per_capita": 219.77,
+   "devengado_per_capita": 131.94
   },
   "Ayacucho": {
    "pia": 20381347.0,
-   "pim": 80970000.0,
-   "certificado": 60260422.87,
-   "comprometido": 52149573.67,
-   "devengado": 47737783.55,
-   "girado": 47388601.81,
-   "filas": 11960,
+   "pim": 81085760.0,
+   "certificado": 60782405.27,
+   "comprometido": 52683283.25,
+   "devengado": 48386314.99,
+   "girado": 47761514.49,
+   "filas": 12320,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 2122625.41,
@@ -276,20 +276,20 @@
     "09": 6337530.41,
     "10": 5415368.13,
     "11": 4266519.2,
-    "12": 989828.64
+    "12": 1638360.08
    },
-   "avance_pct": 59.0,
-   "pim_per_capita": 131.41,
-   "devengado_per_capita": 77.47
+   "avance_pct": 59.7,
+   "pim_per_capita": 131.6,
+   "devengado_per_capita": 78.53
   },
   "Cajamarca": {
    "pia": 19247219.0,
-   "pim": 84801399.0,
-   "certificado": 79637892.23,
-   "comprometido": 59664391.05,
-   "devengado": 52961707.33,
-   "girado": 51297734.31,
-   "filas": 11521,
+   "pim": 85358215.0,
+   "certificado": 80272008.02,
+   "comprometido": 60451728.12,
+   "devengado": 53951403.42,
+   "girado": 51626055.81,
+   "filas": 11686,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 409114.1,
@@ -303,20 +303,20 @@
     "09": 6701008.65,
     "10": 4312039.87,
     "11": 6289568.88,
-    "12": 3673024.83
+    "12": 4662720.92
    },
-   "avance_pct": 62.5,
-   "pim_per_capita": 63.24,
-   "devengado_per_capita": 39.49
+   "avance_pct": 63.2,
+   "pim_per_capita": 63.65,
+   "devengado_per_capita": 40.23
   },
   "Callao": {
    "pia": 12082578.0,
-   "pim": 171223982.0,
-   "certificado": 164443288.14,
-   "comprometido": 66372680.9,
-   "devengado": 51168568.83,
-   "girado": 49538210.62,
-   "filas": 3318,
+   "pim": 171413364.0,
+   "certificado": 150484200.58,
+   "comprometido": 69289692.86,
+   "devengado": 51705174.47,
+   "girado": 50569347.26,
+   "filas": 3384,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 360106.31,
@@ -330,20 +330,20 @@
     "09": 1861434.41,
     "10": 16297699.01,
     "11": 20180456.87,
-    "12": 6146540.78
+    "12": 6683146.42
    },
-   "avance_pct": 29.9,
-   "pim_per_capita": 172.17,
-   "devengado_per_capita": 51.45
+   "avance_pct": 30.2,
+   "pim_per_capita": 172.36,
+   "devengado_per_capita": 51.99
   },
   "Cusco": {
    "pia": 194813529.0,
-   "pim": 261832890.0,
-   "certificado": 245888494.44,
-   "comprometido": 179836839.63,
-   "devengado": 165904094.73,
-   "girado": 152689768.02,
-   "filas": 20048,
+   "pim": 267111890.0,
+   "certificado": 247244582.85,
+   "comprometido": 184135577.02,
+   "devengado": 172241169.72,
+   "girado": 153536503.07,
+   "filas": 20407,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 1027696.73,
@@ -357,20 +357,20 @@
     "09": 20897344.45,
     "10": 15923969.47,
     "11": 20988598.68,
-    "12": 11664716.37
+    "12": 18001791.36
    },
-   "avance_pct": 63.4,
-   "pim_per_capita": 217.19,
-   "devengado_per_capita": 137.62
+   "avance_pct": 64.5,
+   "pim_per_capita": 221.57,
+   "devengado_per_capita": 142.88
   },
   "Huancavelica": {
    "pia": 21709147.0,
-   "pim": 89489503.0,
-   "certificado": 67172844.22,
-   "comprometido": 58191829.98,
-   "devengado": 49116321.93,
-   "girado": 48359533.85,
-   "filas": 10407,
+   "pim": 89602344.0,
+   "certificado": 68062146.17,
+   "comprometido": 58287815.38,
+   "devengado": 49208478.01,
+   "girado": 48796136.27,
+   "filas": 10593,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 361548.36,
@@ -384,20 +384,20 @@
     "09": 7874368.03,
     "10": 3038607.68,
     "11": 7034395.88,
-    "12": 3181213.9
+    "12": 3273369.98
    },
    "avance_pct": 54.9,
-   "pim_per_capita": 257.42,
-   "devengado_per_capita": 141.29
+   "pim_per_capita": 257.75,
+   "devengado_per_capita": 141.55
   },
   "Huanuco": {
    "pia": 21821361.0,
-   "pim": 73171883.0,
-   "certificado": 61571675.48,
-   "comprometido": 46786494.66,
-   "devengado": 41533919.42,
-   "girado": 40612567.54,
-   "filas": 10700,
+   "pim": 73364572.0,
+   "certificado": 61567238.25,
+   "comprometido": 47686574.06,
+   "devengado": 41754007.02,
+   "girado": 41179546.48,
+   "filas": 10844,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 1455772.71,
@@ -411,20 +411,20 @@
     "09": 6047702.76,
     "10": 4621789.27,
     "11": 7541916.26,
-    "12": 2849008.51
+    "12": 3069096.11
    },
-   "avance_pct": 56.8,
-   "pim_per_capita": 101.48,
-   "devengado_per_capita": 57.6
+   "avance_pct": 56.9,
+   "pim_per_capita": 101.75,
+   "devengado_per_capita": 57.91
   },
   "Ica": {
    "pia": 134721542.0,
-   "pim": 515834795.0,
-   "certificado": 490656881.36,
-   "comprometido": 455184412.62,
-   "devengado": 418222366.01,
-   "girado": 400155965.38,
-   "filas": 6194,
+   "pim": 516347675.0,
+   "certificado": 494892103.54,
+   "comprometido": 457781714.57,
+   "devengado": 418961202.31,
+   "girado": 410854605.38,
+   "filas": 6322,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 10196399.86,
@@ -438,20 +438,20 @@
     "09": 26298388.69,
     "10": 35273351.13,
     "11": 24414083.26,
-    "12": 20402716.54
+    "12": 21141552.84
    },
    "avance_pct": 81.1,
-   "pim_per_capita": 606.32,
-   "devengado_per_capita": 491.58
+   "pim_per_capita": 606.92,
+   "devengado_per_capita": 492.45
   },
   "Junin": {
    "pia": 47660158.0,
-   "pim": 170937805.0,
-   "certificado": 149193666.44,
-   "comprometido": 103598423.95,
-   "devengado": 81201913.4,
-   "girado": 78303072.97,
-   "filas": 14489,
+   "pim": 171035225.0,
+   "certificado": 149748220.99,
+   "comprometido": 104016707.24,
+   "devengado": 81586279.76,
+   "girado": 78782371.44,
+   "filas": 14753,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 725832.37,
@@ -465,20 +465,20 @@
     "09": 11360086.89,
     "10": 13878559.62,
     "11": 8946210.46,
-    "12": 5346062.45
+    "12": 5730428.81
    },
-   "avance_pct": 47.5,
-   "pim_per_capita": 137.19,
-   "devengado_per_capita": 65.17
+   "avance_pct": 47.7,
+   "pim_per_capita": 137.26,
+   "devengado_per_capita": 65.48
   },
   "La Libertad": {
    "pia": 20314405.0,
-   "pim": 143161620.0,
-   "certificado": 120676857.19,
-   "comprometido": 54462292.39,
-   "devengado": 41986087.02,
-   "girado": 41144693.85,
-   "filas": 9637,
+   "pim": 143707465.0,
+   "certificado": 123259968.74,
+   "comprometido": 55135035.4,
+   "devengado": 42758545.16,
+   "girado": 42193517.21,
+   "filas": 9969,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 286074.12,
@@ -492,20 +492,20 @@
     "09": 4042099.24,
     "10": 6755738.68,
     "11": 8023725.29,
-    "12": 3880284.13
+    "12": 4652742.27
    },
-   "avance_pct": 29.3,
-   "pim_per_capita": 80.51,
-   "devengado_per_capita": 23.61
+   "avance_pct": 29.8,
+   "pim_per_capita": 80.82,
+   "devengado_per_capita": 24.05
   },
   "Lambayeque": {
    "pia": 17201189.0,
-   "pim": 105215298.0,
-   "certificado": 90120550.02,
-   "comprometido": 53821626.17,
-   "devengado": 47424881.74,
-   "girado": 44783001.85,
-   "filas": 6044,
+   "pim": 105478639.0,
+   "certificado": 90794908.12,
+   "comprometido": 55308129.56,
+   "devengado": 47642149.89,
+   "girado": 47225642.62,
+   "filas": 6137,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 342605.94,
@@ -519,20 +519,20 @@
     "09": 3155858.15,
     "10": 9410230.53,
     "11": 10275978.84,
-    "12": 5172842.13
+    "12": 5390110.28
    },
-   "avance_pct": 45.1,
-   "pim_per_capita": 87.88,
-   "devengado_per_capita": 39.61
+   "avance_pct": 45.2,
+   "pim_per_capita": 88.1,
+   "devengado_per_capita": 39.79
   },
   "Lima": {
    "pia": 1167402146.0,
-   "pim": 1715049278.0,
-   "certificado": 1612109259.62,
-   "comprometido": 1333154269.91,
-   "devengado": 936658869.16,
-   "girado": 929452605.03,
-   "filas": 42505,
+   "pim": 1716873709.0,
+   "certificado": 1615334223.04,
+   "comprometido": 1375313870.28,
+   "devengado": 975240469.99,
+   "girado": 933693330.1,
+   "filas": 43187,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 27858425.94,
@@ -546,20 +546,20 @@
     "09": 46346013.19,
     "10": 155694602.58,
     "11": 50128827.57,
-    "12": 23127437.32
+    "12": 61709038.15
    },
-   "avance_pct": 54.6,
-   "pim_per_capita": 180.81,
-   "devengado_per_capita": 98.75
+   "avance_pct": 56.8,
+   "pim_per_capita": 181.0,
+   "devengado_per_capita": 102.81
   },
   "Loreto": {
    "pia": 16858067.0,
-   "pim": 34861418.0,
-   "certificado": 26816228.94,
-   "comprometido": 23553785.6,
-   "devengado": 20873499.6,
-   "girado": 20743474.58,
-   "filas": 5268,
+   "pim": 35825998.0,
+   "certificado": 28768691.9,
+   "comprometido": 23813420.93,
+   "devengado": 20966600.87,
+   "girado": 20787793.25,
+   "filas": 5372,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 445424.26,
@@ -573,20 +573,20 @@
     "09": 3314633.52,
     "10": 1331109.03,
     "11": 1072236.08,
-    "12": 273000.54
+    "12": 366101.81
    },
-   "avance_pct": 59.9,
-   "pim_per_capita": 39.46,
-   "devengado_per_capita": 23.63
+   "avance_pct": 58.5,
+   "pim_per_capita": 40.55,
+   "devengado_per_capita": 23.73
   },
   "Madre de Dios": {
    "pia": 59280697.0,
-   "pim": 14420662.0,
-   "certificado": 11744813.65,
-   "comprometido": 9048307.66,
-   "devengado": 8079620.84,
-   "girado": 7978901.08,
-   "filas": 2138,
+   "pim": 12807882.0,
+   "certificado": 11915600.65,
+   "comprometido": 9234951.1,
+   "devengado": 8248985.11,
+   "girado": 8135598.68,
+   "filas": 2171,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 162718.27,
@@ -600,20 +600,20 @@
     "09": 1384594.44,
     "10": 586919.32,
     "11": 693207.77,
-    "12": 134615.51
+    "12": 303979.78
    },
-   "avance_pct": 56.0,
-   "pim_per_capita": 102.22,
-   "devengado_per_capita": 57.27
+   "avance_pct": 64.4,
+   "pim_per_capita": 90.79,
+   "devengado_per_capita": 58.47
   },
   "Moquegua": {
    "pia": 11389577.0,
-   "pim": 81372075.0,
-   "certificado": 67295023.47,
-   "comprometido": 57707611.12,
-   "devengado": 45849707.22,
-   "girado": 43831252.73,
-   "filas": 5686,
+   "pim": 81490637.0,
+   "certificado": 67443975.77,
+   "comprometido": 57803909.12,
+   "devengado": 45966908.74,
+   "girado": 44004845.32,
+   "filas": 5832,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 108354.1,
@@ -627,20 +627,20 @@
     "09": 7337186.67,
     "10": 4543449.39,
     "11": 4391893.09,
-    "12": 725539.94
+    "12": 842741.46
    },
-   "avance_pct": 56.3,
-   "pim_per_capita": 465.35,
-   "devengado_per_capita": 262.2
+   "avance_pct": 56.4,
+   "pim_per_capita": 466.03,
+   "devengado_per_capita": 262.87
   },
   "Pasco": {
    "pia": 18970451.0,
-   "pim": 59017803.0,
-   "certificado": 50134364.97,
-   "comprometido": 40983717.17,
-   "devengado": 37995242.03,
-   "girado": 37475194.99,
-   "filas": 5669,
+   "pim": 59179146.0,
+   "certificado": 51789816.26,
+   "comprometido": 41920568.15,
+   "devengado": 38209782.15,
+   "girado": 37728408.53,
+   "filas": 5755,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 103985.82,
@@ -654,20 +654,20 @@
     "09": 1506370.6,
     "10": 10488849.33,
     "11": 3139217.41,
-    "12": 2174540.93
+    "12": 2389081.05
    },
-   "avance_pct": 64.4,
-   "pim_per_capita": 232.29,
-   "devengado_per_capita": 149.55
+   "avance_pct": 64.6,
+   "pim_per_capita": 232.93,
+   "devengado_per_capita": 150.39
   },
   "Piura": {
    "pia": 93328277.0,
-   "pim": 296915734.0,
-   "certificado": 269304774.06,
-   "comprometido": 171445103.36,
-   "devengado": 149994474.86,
-   "girado": 143472033.28,
-   "filas": 9830,
+   "pim": 312894953.0,
+   "certificado": 276874543.02,
+   "comprometido": 172622753.87,
+   "devengado": 151065199.68,
+   "girado": 146285085.72,
+   "filas": 10015,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 1417275.5,
@@ -681,20 +681,20 @@
     "09": 14024084.73,
     "10": 28123407.16,
     "11": 41168198.4,
-    "12": 8255911.8
+    "12": 9326636.62
    },
-   "avance_pct": 50.5,
-   "pim_per_capita": 159.91,
-   "devengado_per_capita": 80.78
+   "avance_pct": 48.3,
+   "pim_per_capita": 168.51,
+   "devengado_per_capita": 81.36
   },
   "Puno": {
    "pia": 56954971.0,
-   "pim": 192159308.0,
-   "certificado": 158879869.77,
-   "comprometido": 105409389.95,
-   "devengado": 98458115.07,
-   "girado": 95979537.82,
-   "filas": 14668,
+   "pim": 191748772.0,
+   "certificado": 161797757.16,
+   "comprometido": 104842174.94,
+   "devengado": 98702196.17,
+   "girado": 96555518.95,
+   "filas": 15560,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 812536.88,
@@ -708,20 +708,20 @@
     "09": 19131267.7,
     "10": 5431681.47,
     "11": 30266917.97,
-    "12": 2435076.44
+    "12": 2679157.54
    },
-   "avance_pct": 51.2,
-   "pim_per_capita": 163.86,
-   "devengado_per_capita": 83.96
+   "avance_pct": 51.5,
+   "pim_per_capita": 163.51,
+   "devengado_per_capita": 84.17
   },
   "San Martin": {
    "pia": 32679495.0,
-   "pim": 76426564.0,
-   "certificado": 64218620.48,
-   "comprometido": 58845173.49,
-   "devengado": 50298467.94,
-   "girado": 48833505.08,
-   "filas": 8171,
+   "pim": 76538600.0,
+   "certificado": 65278574.65,
+   "comprometido": 59280302.31,
+   "devengado": 50449734.48,
+   "girado": 48894616.15,
+   "filas": 8262,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 856444.78,
@@ -735,20 +735,20 @@
     "09": 6269687.27,
     "10": 4237129.64,
     "11": 12139967.43,
-    "12": 583268.68
+    "12": 734535.22
    },
-   "avance_pct": 65.8,
-   "pim_per_capita": 93.96,
-   "devengado_per_capita": 61.84
+   "avance_pct": 65.9,
+   "pim_per_capita": 94.1,
+   "devengado_per_capita": 62.02
   },
   "Tacna": {
    "pia": 9444979.0,
-   "pim": 54543535.0,
-   "certificado": 46885720.48,
-   "comprometido": 45979216.65,
-   "devengado": 40258765.06,
-   "girado": 38606370.4,
-   "filas": 6217,
+   "pim": 54534430.0,
+   "certificado": 46998458.89,
+   "comprometido": 46056889.27,
+   "devengado": 40570351.01,
+   "girado": 38844729.78,
+   "filas": 6286,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 203083.69,
@@ -762,20 +762,20 @@
     "09": 3548882.35,
     "10": 2664091.75,
     "11": 6894497.44,
-    "12": 1556651.02
+    "12": 1868236.97
    },
-   "avance_pct": 73.8,
-   "pim_per_capita": 165.62,
-   "devengado_per_capita": 122.24
+   "avance_pct": 74.4,
+   "pim_per_capita": 165.59,
+   "devengado_per_capita": 123.19
   },
   "Tumbes": {
    "pia": 76889564.0,
-   "pim": 155225708.0,
-   "certificado": 134739535.54,
-   "comprometido": 105023488.06,
-   "devengado": 100857537.19,
-   "girado": 100221775.48,
-   "filas": 2637,
+   "pim": 152706191.0,
+   "certificado": 137230179.63,
+   "comprometido": 105092301.93,
+   "devengado": 101680822.22,
+   "girado": 100466026.62,
+   "filas": 2730,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 103354.39,
@@ -789,20 +789,20 @@
     "09": 29081115.09,
     "10": 7908910.01,
     "11": 4013081.6,
-    "12": 3650426.25
+    "12": 4473711.28
    },
-   "avance_pct": 65.0,
-   "pim_per_capita": 690.31,
-   "devengado_per_capita": 448.53
+   "avance_pct": 66.6,
+   "pim_per_capita": 679.11,
+   "devengado_per_capita": 452.19
   },
   "Ucayali": {
    "pia": 18342249.0,
-   "pim": 64184803.0,
-   "certificado": 57814395.39,
-   "comprometido": 50498312.74,
-   "devengado": 46602191.12,
-   "girado": 46481481.79,
-   "filas": 3463,
+   "pim": 64184646.0,
+   "certificado": 58460365.28,
+   "comprometido": 50913606.15,
+   "devengado": 46744207.94,
+   "girado": 46525162.38,
+   "filas": 3511,
    "devengado_por_mes": {
     "00": 0.0,
     "01": 145723.21,
@@ -816,11 +816,11 @@
     "09": 5573347.73,
     "10": 1260644.18,
     "11": 988243.86,
-    "12": 211499.65
+    "12": 353516.47
    },
-   "avance_pct": 72.6,
-   "pim_per_capita": 129.29,
-   "devengado_per_capita": 93.87
+   "avance_pct": 72.8,
+   "pim_per_capita": 129.28,
+   "devengado_per_capita": 94.16
   }
  },
  "advertencias": [
